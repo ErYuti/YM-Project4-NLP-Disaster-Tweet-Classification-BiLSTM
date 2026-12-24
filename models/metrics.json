@@ -1,0 +1,258 @@
+{
+  "selected_experiment": "Experiment 2 - BiLSTM without class weights",
+  "architecture": "Embedding(30000,128,mask_zero=True) -> SpatialDropout1D(0.3) -> Bidirectional(LSTM(64,dropout=0.3)) -> Dense(64,relu) -> Dropout(0.4) -> Dense(10,softmax)",
+  "vocab_size": 30000,
+  "max_length": 100,
+  "class_order": [
+    "caution_and_advice",
+    "displaced_people_and_evacuations",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "requests_or_urgent_needs",
+    "rescue_volunteering_or_donation_effort",
+    "sympathy_and_support"
+  ],
+  "train": {
+    "accuracy": 0.8427079636098709,
+    "macro_f1": 0.7863712317432838,
+    "classification_report": {
+      "caution_and_advice": {
+        "precision": 0.810126582278481,
+        "recall": 0.7970323264440912,
+        "f1-score": 0.8035261119273407,
+        "support": 3774.0
+      },
+      "displaced_people_and_evacuations": {
+        "precision": 0.8845897264843229,
+        "recall": 0.9471428571428572,
+        "f1-score": 0.9147982062780269,
+        "support": 2800.0
+      },
+      "infrastructure_and_utility_damage": {
+        "precision": 0.8634742740703005,
+        "recall": 0.889763779527559,
+        "f1-score": 0.8764219234746639,
+        "support": 5715.0
+      },
+      "injured_or_dead_people": {
+        "precision": 0.8985925658607001,
+        "recall": 0.974559686888454,
+        "f1-score": 0.9350356740518213,
+        "support": 5110.0
+      },
+      "missing_or_found_people": {
+        "precision": 0.9390243902439024,
+        "recall": 0.308,
+        "f1-score": 0.463855421686747,
+        "support": 250.0
+      },
+      "not_humanitarian": {
+        "precision": 0.7333015267175572,
+        "recall": 0.6975266621284321,
+        "f1-score": 0.7149668566112338,
+        "support": 4407.0
+      },
+      "other_relevant_information": {
+        "precision": 0.763039629579191,
+        "recall": 0.6590989295377014,
+        "f1-score": 0.7072708911890937,
+        "support": 8501.0
+      },
+      "requests_or_urgent_needs": {
+        "precision": 0.7004297114794352,
+        "recall": 0.6224768139661757,
+        "f1-score": 0.6591565569035239,
+        "support": 1833.0
+      },
+      "rescue_volunteering_or_donation_effort": {
+        "precision": 0.8709280128086705,
+        "recall": 0.9497683164327446,
+        "f1-score": 0.9086411821394154,
+        "support": 14891.0
+      },
+      "sympathy_and_support": {
+        "precision": 0.9058265582655827,
+        "recall": 0.85568,
+        "f1-score": 0.8800394931709725,
+        "support": 6250.0
+      },
+      "accuracy": 0.8427079636098709,
+      "macro avg": {
+        "precision": 0.8369332977788144,
+        "recall": 0.7701049372068015,
+        "f1-score": 0.7863712317432838,
+        "support": 53531.0
+      },
+      "weighted avg": {
+        "precision": 0.8392920167646523,
+        "recall": 0.8427079636098709,
+        "f1-score": 0.8387497972001537,
+        "support": 53531.0
+      }
+    }
+  },
+  "validation": {
+    "accuracy": 0.7454125497241114,
+    "macro_f1": 0.6889677950487495,
+    "classification_report": {
+      "caution_and_advice": {
+        "precision": 0.6692307692307692,
+        "recall": 0.6327272727272727,
+        "f1-score": 0.6504672897196262,
+        "support": 550.0
+      },
+      "displaced_people_and_evacuations": {
+        "precision": 0.8894230769230769,
+        "recall": 0.9046454767726161,
+        "f1-score": 0.896969696969697,
+        "support": 409.0
+      },
+      "infrastructure_and_utility_damage": {
+        "precision": 0.7659574468085106,
+        "recall": 0.779783393501805,
+        "f1-score": 0.7728085867620751,
+        "support": 831.0
+      },
+      "injured_or_dead_people": {
+        "precision": 0.869727047146402,
+        "recall": 0.9396782841823056,
+        "f1-score": 0.9033505154639175,
+        "support": 746.0
+      },
+      "missing_or_found_people": {
+        "precision": 0.9090909090909091,
+        "recall": 0.2777777777777778,
+        "f1-score": 0.425531914893617,
+        "support": 36.0
+      },
+      "not_humanitarian": {
+        "precision": 0.5389507154213037,
+        "recall": 0.5263975155279503,
+        "f1-score": 0.5326001571091908,
+        "support": 644.0
+      },
+      "other_relevant_information": {
+        "precision": 0.5609981515711645,
+        "recall": 0.4911003236245955,
+        "f1-score": 0.5237273511647972,
+        "support": 1236.0
+      },
+      "requests_or_urgent_needs": {
+        "precision": 0.573394495412844,
+        "recall": 0.4734848484848485,
+        "f1-score": 0.5186721991701245,
+        "support": 264.0
+      },
+      "rescue_volunteering_or_donation_effort": {
+        "precision": 0.8076923076923077,
+        "recall": 0.8911439114391144,
+        "f1-score": 0.8473684210526315,
+        "support": 2168.0
+      },
+      "sympathy_and_support": {
+        "precision": 0.8350515463917526,
+        "recall": 0.801980198019802,
+        "f1-score": 0.8181818181818182,
+        "support": 909.0
+      },
+      "accuracy": 0.7454125497241114,
+      "macro avg": {
+        "precision": 0.741951646568904,
+        "recall": 0.6718719002058087,
+        "f1-score": 0.6889677950487495,
+        "support": 7793.0
+      },
+      "weighted avg": {
+        "precision": 0.7380852240913791,
+        "recall": 0.7454125497241114,
+        "f1-score": 0.7396526577500625,
+        "support": 7793.0
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.7494722955145119,
+    "macro_f1": 0.6906541990806782,
+    "classification_report": {
+      "caution_and_advice": {
+        "precision": 0.6766121270452358,
+        "recall": 0.6570093457943925,
+        "f1-score": 0.6666666666666666,
+        "support": 1070.0
+      },
+      "displaced_people_and_evacuations": {
+        "precision": 0.8392434988179669,
+        "recall": 0.8987341772151899,
+        "f1-score": 0.8679706601466992,
+        "support": 790.0
+      },
+      "infrastructure_and_utility_damage": {
+        "precision": 0.7992700729927007,
+        "recall": 0.8126159554730983,
+        "f1-score": 0.8058877644894205,
+        "support": 1617.0
+      },
+      "injured_or_dead_people": {
+        "precision": 0.8667929292929293,
+        "recall": 0.9488597097442986,
+        "f1-score": 0.905971626525899,
+        "support": 1447.0
+      },
+      "missing_or_found_people": {
+        "precision": 0.9130434782608695,
+        "recall": 0.2916666666666667,
+        "f1-score": 0.4421052631578947,
+        "support": 72.0
+      },
+      "not_humanitarian": {
+        "precision": 0.5636833046471601,
+        "recall": 0.5261044176706827,
+        "f1-score": 0.5442459493144993,
+        "support": 1245.0
+      },
+      "other_relevant_information": {
+        "precision": 0.5674373795761078,
+        "recall": 0.4894058994599086,
+        "f1-score": 0.5255409324113317,
+        "support": 2407.0
+      },
+      "requests_or_urgent_needs": {
+        "precision": 0.548235294117647,
+        "recall": 0.4472168905950096,
+        "f1-score": 0.492600422832981,
+        "support": 521.0
+      },
+      "rescue_volunteering_or_donation_effort": {
+        "precision": 0.8076267575628462,
+        "recall": 0.8985541597534961,
+        "f1-score": 0.8506675642320206,
+        "support": 4219.0
+      },
+      "sympathy_and_support": {
+        "precision": 0.8302339532093581,
+        "recall": 0.781038374717833,
+        "f1-score": 0.804885141029369,
+        "support": 1772.0
+      },
+      "accuracy": 0.7494722955145119,
+      "macro avg": {
+        "precision": 0.7412178795522822,
+        "recall": 0.6751205597090576,
+        "f1-score": 0.6906541990806782,
+        "support": 15160.0
+      },
+      "weighted avg": {
+        "precision": 0.7408427096016341,
+        "recall": 0.7494722955145119,
+        "f1-score": 0.7427014622338067,
+        "support": 15160.0
+      }
+    }
+  },
+  "accuracy_gap_train_validation_percentage_points": 9.729541388575946,
+  "best_epoch_by_val_loss": 2,
+  "note": "Test metrics are newly computed by this script; the original notebook had not scored the test split."
+}

@@ -1,0 +1,1 @@
+"""ReliefRadar application package."""
